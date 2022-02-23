@@ -13,7 +13,7 @@ https://www.apachefriends.org/pl/index.html
 
 ![image](https://user-images.githubusercontent.com/64191750/155208426-958c2d45-4d6f-491f-8094-86d8057ee9b9.png)
 
-9. W linijce 93 i 237 zmień na swój własny email do wysyłania wiadomości (233 i 89 linijce można zmienić adres pocztowy jeżeli nie chcesz używasz z konta gmail.com)
+9. W linijce 91 zmień na swój własny email do wysyłania wiadomości (87 linijce można zmienić adres pocztowy jeżeli nie chcesz używasz z konta gmail.com) w pliku sql.py
 10. w pliku haslo_konta.txt wpisz swoje hasło do konta zamiast tekstu
 11. Na końcu pliku main.py zmień adres ip na swój aby działało na twoim komputerze i na twoim sieci lokalnej.
 12. Uruchom projekt
