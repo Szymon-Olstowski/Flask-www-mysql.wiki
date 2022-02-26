@@ -34,7 +34,9 @@ https://www.apachefriends.org/pl/index.html
 
 ![image](https://user-images.githubusercontent.com/64191750/155848286-269a0f00-7461-4096-9dca-c367b9890491.png)
 
-Ps. jest aplikacja dostępna na telefon z systemem andorid na ios są prowadzone testy nad aplikacja, oraz jest dostępny na systemach Windows i jest wtyczka do chrome i Firefox (po zainstalowaniu należy się zalogować można odrzucić wysyłania sms przez aplikacje ponieważ ta usługa w wersji darmowej jest ograniczona do 100 sms miesięcznie, a na powiadomień nie ma ograniczeń.
+> *  Jest aplikacja dostępna na telefon z systemem andorid na ios są prowadzone testy nad aplikacja, oraz jest dostępny na systemach Windows i jest wtyczka do chrome i Firefox (po zainstalowaniu należy się zalogować można odrzucić wysyłania sms przez aplikacje ponieważ ta usługa w wersji darmowej jest ograniczona do 100 sms miesięcznie, a na powiadomień nie ma ograniczeń.
+***
+
 18. Zapisz projekt i uruchom go
 19. Zaloguj się na konto które ma permisje admina
 20. Powinno się wskoczyć powiadomieniem że zalogowano użytkownika z kontentego adresu ip.
