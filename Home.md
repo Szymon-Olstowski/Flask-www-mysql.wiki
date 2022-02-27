@@ -1,4 +1,4 @@
-#Flask mysql
+# Flask mysql
 Poradnik jak uzupełnić projekt aby uruchomić program
 1. Zainstalować pytona od wersji 3.10<x
 2. Zainstalować pakiety pytona w pliku requirements.txt
