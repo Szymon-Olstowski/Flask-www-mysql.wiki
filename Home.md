@@ -30,7 +30,7 @@ https://www.apachefriends.org/pl/index.html
 
 ![image](https://user-images.githubusercontent.com/64191750/155848209-f9cf117b-76cc-4abb-82dc-60d7ce81ac65.png)
 
-17. Po kliknięciu w przycisk pojawia się token który należy skopiować i potem wkleić w odpowiednim miejscu w pliku sql.py(dokładnie na linii 116)
+17. Po kliknięciu w przycisk pojawia się token który należy skopiować i potem wkleić w odpowiednim miejscu w pliku sql.py(dokładnie na linii 116) ps. do kodu dodano druge pole na token w przypadku korzystania z 2 kont.
 
 ![image](https://user-images.githubusercontent.com/64191750/155848286-269a0f00-7461-4096-9dca-c367b9890491.png)
 
