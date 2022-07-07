@@ -42,13 +42,17 @@ https://www.apachefriends.org/pl/index.html
 21. Wprowadź swój adres ip na końcu pliku main.py aby działało z twoim internetem
 22. Zapisz projekt i uruchom go
 23. Po prowadzeniu adresu ip powinno pojawić się strona z logowaniem się na stronę
+24. Uwaga każde nowe konto ma weryfikacje dwuetapową. Po porwanej zarejestrowaniu się pojawi się qr code którą trzeba zeskanować aplikacją Authenicator. (ponieważ przy pierwszym logowaniu usuwa się qr code ze względu bezpieczeństwa)
+25. Teraz przy każdym logowaniu trzeba podawać 6 cyfrowy kod z aplikacji.
+26. Jeżeli przepadkiem  usunąłeś token to można resetować za pomocą linku. (do resetowania potrzeba nazwa konta i hasło)
 
-![image](https://user-images.githubusercontent.com/64191750/155210516-16e9b9e8-52f3-4362-9412-116cb247839f.png)
+![image](https://user-images.githubusercontent.com/64191750/177786839-52c50014-1aed-4c90-9682-843bf0dc5044.png)
 
-24. Zaloguj się na konto które ma permisje admina
-25. Powinno się wskoczyć powiadomieniem że zalogowano użytkownika z kontentego adresu ip.
-26. Panel do admina jest pod linkiem adres_ip/admin
+27. Zaloguj się na konto które ma permisje admina
+28. Powinno się wskoczyć powiadomieniem że zalogowano użytkownika z kontentego adresu ip.
+29. Panel do admina jest pod linkiem adres_ip/admin
 
+ 
 
 
 
